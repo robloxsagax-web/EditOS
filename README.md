@@ -7,7 +7,7 @@
   </picture>
 </p>
 
-<h3 align="center">AI-Powered Conversational Video Editing for YouTube Automation</h3>
+<h3 align="center">AI-Powered Conversational Video Editing for YouTube Automation and AI Content Engine Hackathon</h3>
 
 <p align="center"> <b>You talk. The AI edits.</b> From raw footage to a finished, narrated, music-scored YT-ready video in minutes — via plain-language chat. </p>
 
